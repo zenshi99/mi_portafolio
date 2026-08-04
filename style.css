@@ -1,0 +1,174 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: url("assets/fondoo.png") no-repeat center center fixed;
+  background-size: cover;
+  color: #eee;
+}
+
+header {
+  background: rgba(17, 17, 17, 0.6);
+  padding: 20px;
+  backdrop-filter: blur(6px);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #824caf;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+/* Intro */
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  margin: 20px auto;
+  max-width: 1000px;
+  background: rgba(30, 30, 30, 0.5);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+}
+
+.intro-text {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.intro-text h1 {
+  color: #824caf;
+}
+
+.intro-foto img {
+  width: 250px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* Proyectos */
+#proyectos {
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 1000px;
+  background: rgba(30, 30, 30, 0.5);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+}
+
+.proyectos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+  width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #8b4caf;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #ddd;
+  margin-bottom: 15px;
+}
+
+.card .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #874caf;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.card .btn:hover {
+  background: #60388e;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(76,175,80,0.4);
+}
+
+/* Habilidades y contacto */
+#habilidades {
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 800px;
+  background: rgba(30, 30, 30, 0.5);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+}
+
+.habilidades-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+  gap: 20px;
+  text-align: center;
+}
+
+.habilidad {
+  font-weight: bold;     /* letra más gruesa */
+  color: violet;         /* color violeta */
+  font-size: 18px;       /* tamaño más grande */
+  padding: 15px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+}
+
+section {
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 800px;
+  background: rgba(30, 30, 30, 0.5);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+}
+
+h2 {
+  color: #af4c51;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(17, 17, 17, 0.6);
+  color: #aaa;
+  backdrop-filter: blur(6px);
+}
